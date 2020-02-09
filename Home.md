@@ -5,8 +5,6 @@
 An introduction web page and manager's dashboard of an Outlook addin product.
 一款Outlook插件产品的介绍页和管理控制台
 
--------------------------------------------------------------
-
 ***
 
 
@@ -33,9 +31,11 @@ An introduction web page and manager's dashboard of an Outlook addin product.
     
 
 **3) Server-side/服务器端**:
+
     - Developing language / 开发语言: 
         Java (Java web, Servlet + Tomcat), MySQL database  /  Java web 项目搭建于Tomcat，MySql数据库
     
 
 **4) Design/设计**: 
+
    Photoshop. png picture.
