@@ -27,7 +27,7 @@ An introduction web page and manager's dashboard of an Outlook addin product.
         Some function of Table component / 表格组件锁定列筛选等功能。
     
 
-**3) Server-side/服务器端**: 
+**3) Server-side/服务器端**:
     - Developing language / 开发语言: 
         Java (Java web, Servlet + Tomcat), MySQL database 
     
